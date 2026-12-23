@@ -159,14 +159,14 @@ export const tutor = {
   // Add a title to a phase to show it on the timeline. Phases 2–9 are waiting for their real names.
   phases: [
     { n: 1, title: "Stateless chatbot" },
-    { n: 2, title: "" },
-    { n: 3, title: "" },
-    { n: 4, title: "" },
-    { n: 5, title: "" },
-    { n: 6, title: "" },
-    { n: 7, title: "" },
-    { n: 8, title: "" },
-    { n: 9, title: "" },
+    { n: 2, title: "Conversation memory" },
+    { n: 3, title: "Intent detection" },
+    { n: 4, title: "First AI agent (Teacher Agent)" },
+    { n: 5, title: "Multiple specialized agents" },
+    { n: 6, title: "Agent orchestration (LangGraph)" },
+    { n: 7, title: "User progress tracking" },
+    { n: 8, title: "Quiz and evaluation" },
+    { n: 9, title: "Lesson planning" },
     { n: 10, title: "Supervisor-routed multi-agent system" },
   ],
   features: [
